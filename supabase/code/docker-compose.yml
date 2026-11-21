@@ -454,6 +454,12 @@ services:
       R2_BUCKET_NAME: ${R2_BUCKET_NAME}
       META_CAPI_TOKEN_PIXELSC: ${META_CAPI_TOKEN_PIXELSC:-}
       META_CAPI_TOKEN_LEALTYAPP: ${META_CAPI_TOKEN_LEALTYAPP:-}
+            # --- Cola de recibos por correo (nómina) ---
+      N8N_WEBHOOK_RECIBOS_URL: ${N8N_WEBHOOK_RECIBOS_URL:-}
+      N8N_WEBHOOK_RECIBOS_SECRETO: ${N8N_WEBHOOK_RECIBOS_SECRETO:-}
+      COLA_RECIBOS_TOKEN: ${COLA_RECIBOS_TOKEN:-}
+      DESPACHO_CONCURRENCIA: ${DESPACHO_CONCURRENCIA:-2}
+      DESPACHO_SIMULADO: ${DESPACHO_SIMULADO:-}
     command: [ "start", "--main-service", "/home/deno/functions/main" ]
 
   analytics:
