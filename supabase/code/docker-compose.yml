@@ -460,6 +460,10 @@ services:
       COLA_RECIBOS_TOKEN: ${COLA_RECIBOS_TOKEN:-}
       DESPACHO_CONCURRENCIA: ${DESPACHO_CONCURRENCIA:-2}
       DESPACHO_SIMULADO: ${DESPACHO_SIMULADO:-}
+      TFHKA_URL: ${TFHKA_URL:-}
+      TFHKA_USUARIO: ${TFHKA_USUARIO:-}
+      TFHKA_CLAVE: ${TFHKA_CLAVE:-}
+      TFHKA_AMBIENTE: ${TFHKA_AMBIENTE:-}
     command: [ "start", "--main-service", "/home/deno/functions/main" ]
 
   analytics:
