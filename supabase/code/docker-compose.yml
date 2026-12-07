@@ -464,6 +464,9 @@ services:
       TFHKA_USUARIO: ${TFHKA_USUARIO:-}
       TFHKA_CLAVE: ${TFHKA_CLAVE:-}
       TFHKA_AMBIENTE: ${TFHKA_AMBIENTE:-}
+      TFHKA_PROD_URL: ${TFHKA_PROD_URL:-}
+      TFHKA_PROD_USUARIO: ${TFHKA_PROD_USUARIO:-}
+      TFHKA_PROD_CLAVE: ${TFHKA_PROD_CLAVE:-}
     command: [ "start", "--main-service", "/home/deno/functions/main" ]
 
   analytics:
