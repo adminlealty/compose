@@ -468,6 +468,8 @@ services:
       TFHKA_PROD_URL: ${TFHKA_PROD_URL:-}
       TFHKA_PROD_USUARIO: ${TFHKA_PROD_USUARIO:-}
       TFHKA_PROD_CLAVE: ${TFHKA_PROD_CLAVE:-}
+      TELEGRAM_AVISOS_BOT_TOKEN: ${TELEGRAM_AVISOS_BOT_TOKEN:-}
+      TELEGRAM_AVISOS_WEBHOOK_SECRET: ${TELEGRAM_AVISOS_WEBHOOK_SECRET:-}
     command: [ "start", "--main-service", "/home/deno/functions/main" ]
 
   analytics:
